@@ -1,3 +1,4 @@
+package Day1;
 
 // Topic 4: user input and data types in java
 
